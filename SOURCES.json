@@ -1,0 +1,61 @@
+{
+  "files": {
+    "oci.com.ubuntu.bionic.usn.oval.xml.bz2": {
+      "downloaded_at": "2026-12-12T04:41:35Z",
+      "generator_timestamp": "2026-12-11T09:15:24",
+      "last_modified": "Fri, 11 Dec 2026 09:15:42 GMT",
+      "sha256": "1432dae7953c4776141ab061aca2fc81f5b889c6b55b6dbdf0dd2becc2ebc2a3",
+      "size": 1129406,
+      "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.bionic.usn.oval.xml.bz2"
+    },
+    "oci.com.ubuntu.focal.usn.oval.xml.bz2": {
+      "downloaded_at": "2026-12-12T04:41:36Z",
+      "generator_timestamp": "2026-12-11T09:14:37",
+      "last_modified": "Fri, 11 Dec 2026 09:14:57 GMT",
+      "sha256": "a4e8ac10f557f048d5e1ceabf0780979c4de83d3da47b545189840f9ffca856b",
+      "size": 1448280,
+      "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.focal.usn.oval.xml.bz2"
+    },
+    "oci.com.ubuntu.jammy.usn.oval.xml.bz2": {
+      "downloaded_at": "2026-12-12T04:41:39Z",
+      "generator_timestamp": "2026-12-11T09:13:45",
+      "last_modified": "Fri, 11 Dec 2026 09:14:08 GMT",
+      "sha256": "5d1e1b28cc467045113d6c0629d7d4a2fc2cd6849952874eb7ffb6f43e95247b",
+      "size": 1996454,
+      "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.jammy.usn.oval.xml.bz2"
+    },
+    "oci.com.ubuntu.noble.usn.oval.xml.bz2": {
+      "downloaded_at": "2026-12-12T04:41:41Z",
+      "generator_timestamp": "2026-12-11T09:11:34",
+      "last_modified": "Fri, 11 Dec 2026 09:11:48 GMT",
+      "sha256": "cd40a68d3232d5cb16643eb3fd95b86d425c7a0830de72dd7b8841693da44446",
+      "size": 1873207,
+      "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.noble.usn.oval.xml.bz2"
+    },
+    "oci.com.ubuntu.resolute.usn.oval.xml.bz2": {
+      "downloaded_at": "2026-12-12T04:41:42Z",
+      "generator_timestamp": "2026-12-11T09:10:48",
+      "last_modified": "Fri, 11 Dec 2026 09:10:53 GMT",
+      "sha256": "3c445875db177d7df474416d076201fd8b04a39abb94014c8734e9c6aec95681",
+      "size": 730725,
+      "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.resolute.usn.oval.xml.bz2"
+    },
+    "oci.com.ubuntu.trusty.usn.oval.xml.bz2": {
+      "downloaded_at": "2026-12-12T04:41:31Z",
+      "generator_timestamp": "2026-12-11T09:16:19",
+      "last_modified": "Fri, 11 Dec 2026 09:16:26 GMT",
+      "sha256": "1d701020484463e08f49c02a5d5da3f398dc6ed83bfea92013afe17bfb2c0b78",
+      "size": 890436,
+      "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.trusty.usn.oval.xml.bz2"
+    },
+    "oci.com.ubuntu.xenial.usn.oval.xml.bz2": {
+      "downloaded_at": "2026-12-12T04:41:33Z",
+      "generator_timestamp": "2026-12-11T09:16:01",
+      "last_modified": "Fri, 11 Dec 2026 09:16:17 GMT",
+      "sha256": "2423fa35aaba4f5072e76b5d45a8061278760e07a330460036cf5854e5d96c26",
+      "size": 1109110,
+      "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.xenial.usn.oval.xml.bz2"
+    }
+  },
+  "source": "https://security-metadata.canonical.com/oval/"
+}
